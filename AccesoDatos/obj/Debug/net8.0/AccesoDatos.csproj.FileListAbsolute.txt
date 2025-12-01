@@ -28,3 +28,16 @@ C:\emi\Software\BackendClinicaMedica-\AccesoDatos\obj\Debug\net8.0\AccesoDatos.d
 C:\emi\Software\BackendClinicaMedica-\AccesoDatos\obj\Debug\net8.0\refint\AccesoDatos.dll
 C:\emi\Software\BackendClinicaMedica-\AccesoDatos\obj\Debug\net8.0\AccesoDatos.pdb
 C:\emi\Software\BackendClinicaMedica-\AccesoDatos\obj\Debug\net8.0\ref\AccesoDatos.dll
+D:\GIT\BackendClinicaMedica-\BackendClinicaMedica-\AccesoDatos\bin\Debug\net8.0\AccesoDatos.deps.json
+D:\GIT\BackendClinicaMedica-\BackendClinicaMedica-\AccesoDatos\bin\Debug\net8.0\AccesoDatos.dll
+D:\GIT\BackendClinicaMedica-\BackendClinicaMedica-\AccesoDatos\bin\Debug\net8.0\AccesoDatos.pdb
+D:\GIT\BackendClinicaMedica-\BackendClinicaMedica-\AccesoDatos\obj\Debug\net8.0\AccesoDatos.csproj.AssemblyReference.cache
+D:\GIT\BackendClinicaMedica-\BackendClinicaMedica-\AccesoDatos\obj\Debug\net8.0\AccesoDatos.GeneratedMSBuildEditorConfig.editorconfig
+D:\GIT\BackendClinicaMedica-\BackendClinicaMedica-\AccesoDatos\obj\Debug\net8.0\AccesoDatos.AssemblyInfoInputs.cache
+D:\GIT\BackendClinicaMedica-\BackendClinicaMedica-\AccesoDatos\obj\Debug\net8.0\AccesoDatos.AssemblyInfo.cs
+D:\GIT\BackendClinicaMedica-\BackendClinicaMedica-\AccesoDatos\obj\Debug\net8.0\AccesoDatos.csproj.CoreCompileInputs.cache
+D:\GIT\BackendClinicaMedica-\BackendClinicaMedica-\AccesoDatos\obj\Debug\net8.0\AccesoDatos.sourcelink.json
+D:\GIT\BackendClinicaMedica-\BackendClinicaMedica-\AccesoDatos\obj\Debug\net8.0\AccesoDatos.dll
+D:\GIT\BackendClinicaMedica-\BackendClinicaMedica-\AccesoDatos\obj\Debug\net8.0\refint\AccesoDatos.dll
+D:\GIT\BackendClinicaMedica-\BackendClinicaMedica-\AccesoDatos\obj\Debug\net8.0\AccesoDatos.pdb
+D:\GIT\BackendClinicaMedica-\BackendClinicaMedica-\AccesoDatos\obj\Debug\net8.0\ref\AccesoDatos.dll

@@ -19,7 +19,7 @@ namespace Api.Controllers
         public async Task<IActionResult> GetAll()
         {
             var _context =  _unitOfWork.Create(false);
-            var niveles = await _context.Repositorios.NivelRepositorio.ObtenerTodosAsync();
+            var niveles = await _context.Repositorios.NivelEmergenciaRepositorio.ObtenerTodosAsync();
             return Ok(niveles);
         }
     }

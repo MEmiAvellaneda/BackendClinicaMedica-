@@ -194,7 +194,11 @@
         "frameworks": {
           "net8.0": {
             "targetAlias": "net8.0",
-            "projectReferences": {}
+            "projectReferences": {
+              "C:\\emi\\Software\\BackendClinicaMedica-\\AccesoDatos\\AccesoDatos.csproj": {
+                "projectPath": "C:\\emi\\Software\\BackendClinicaMedica-\\AccesoDatos\\AccesoDatos.csproj"
+              }
+            }
           }
         },
         "warningProperties": {

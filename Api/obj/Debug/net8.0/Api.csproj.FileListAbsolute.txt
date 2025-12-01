@@ -216,3 +216,15 @@ C:\emi\Software\BackendClinicaMedica-\Api\obj\Debug\net8.0\refint\Api.dll
 C:\emi\Software\BackendClinicaMedica-\Api\obj\Debug\net8.0\Api.pdb
 C:\emi\Software\BackendClinicaMedica-\Api\obj\Debug\net8.0\Api.genruntimeconfig.cache
 C:\emi\Software\BackendClinicaMedica-\Api\obj\Debug\net8.0\ref\Api.dll
+D:\GIT\BackendClinicaMedica-\BackendClinicaMedica-\Api\obj\Debug\net8.0\Api.csproj.AssemblyReference.cache
+D:\GIT\BackendClinicaMedica-\BackendClinicaMedica-\Api\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\GIT\BackendClinicaMedica-\BackendClinicaMedica-\Api\obj\Debug\net8.0\Api.GeneratedMSBuildEditorConfig.editorconfig
+D:\GIT\BackendClinicaMedica-\BackendClinicaMedica-\Api\obj\Debug\net8.0\Api.AssemblyInfoInputs.cache
+D:\GIT\BackendClinicaMedica-\BackendClinicaMedica-\Api\obj\Debug\net8.0\Api.AssemblyInfo.cs
+D:\GIT\BackendClinicaMedica-\BackendClinicaMedica-\Api\obj\Debug\net8.0\Api.csproj.CoreCompileInputs.cache
+D:\GIT\BackendClinicaMedica-\BackendClinicaMedica-\Api\obj\Debug\net8.0\Api.MvcApplicationPartsAssemblyInfo.cs
+D:\GIT\BackendClinicaMedica-\BackendClinicaMedica-\Api\obj\Debug\net8.0\Api.MvcApplicationPartsAssemblyInfo.cache
+D:\GIT\BackendClinicaMedica-\BackendClinicaMedica-\Api\obj\Debug\net8.0\Api.sourcelink.json
+D:\GIT\BackendClinicaMedica-\BackendClinicaMedica-\Api\obj\Debug\net8.0\Api.dll
+D:\GIT\BackendClinicaMedica-\BackendClinicaMedica-\Api\obj\Debug\net8.0\refint\Api.dll
+D:\GIT\BackendClinicaMedica-\BackendClinicaMedica-\Api\obj\Debug\net8.0\Api.pdb
